@@ -1,0 +1,23 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; width: 320px; padding: 16px; background: #0e0f12; color: #b4b9c6; font: 400 13px/1.5 Inter, system-ui, sans-serif; }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.word { font: 700 22px/1 "Space Grotesk", system-ui, sans-serif; letter-spacing: -0.02em; color: #e7e9ee; }
+.word i { font-style: normal; color: #c6f24e; }
+.muted { color: #9aa0b0; }
+#state { font-family: ui-monospace, Menlo, monospace; font-size: 12px; margin-bottom: 16px; }
+#state b { color: #e7e9ee; font-weight: 400; }
+.actions { display: flex; gap: 8px; }
+button { height: 44px; border-radius: 6px; border: 1px solid transparent; font: 600 13px Inter, system-ui, sans-serif; cursor: pointer; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.primary { flex: 1; background: #c6f24e; color: #0e0f12; }
+.primary:hover:not(:disabled) { background: #e2ff9a; }
+.secondary { background: #1f2228; color: #e7e9ee; padding: 0 14px; }
+.chips { display: flex; gap: 6px; margin-top: 12px; flex-wrap: wrap; }
+.chip { height: 20px; padding: 0 8px; border-radius: 4px; font: 400 11px/20px ui-monospace, Menlo, monospace; }
+.chip.filled { background: #1f2a0c; color: #c6f24e; }
+.chip.suggested { background: #0f2533; color: #5cc8ff; }
+.chip.review { background: #2b2010; color: #ffb86b; }
+.msg { margin: 12px 0 0; color: #ff6b6b; min-height: 0; }
+.msg.ok { color: #9aa0b0; }
+.foot { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid #2a2d35; color: #5a5f6c; font-size: 12px; }

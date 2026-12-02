@@ -1,0 +1,6 @@
+node_modules/
+.next/
+web/data/
+*.log
+.DS_Store
+.env*

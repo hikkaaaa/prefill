@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+      <rect x="4" y="16" width="56" height="32" rx="7" fill="none" stroke="#e7e9ee" stroke-width="3" />
+      <path d="M14 26 l6 6 -6 6" fill="none" stroke="#c6f24e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="26" y="25" width="16" height="14" rx="2" fill="#c6f24e" />
+      <rect x="46" y="25" width="3" height="14" fill="#5cc8ff" />
+    </svg>
+    <span class="word">prefill<i>_</i></span>
+  </header>
+  <section id="state" class="muted">Loading…</section>
+  <div class="actions">
+    <button id="fill" class="primary" disabled>Fill this page</button>
+    <button id="refresh" class="secondary" disabled>Refresh data</button>
+  </div>
+  <div id="result" class="chips"></div>
+  <p id="msg" class="msg"></p>
+  <p class="foot">You review and press submit. Nothing is sent for you.</p>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
